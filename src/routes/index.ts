@@ -11,4 +11,12 @@ router.use('/auth-api', userRouter);
 
 router.use('/dragon-api/', dragonReviewerUserDataRouter);
 
+router.use('/general/awake', async (req, res, next) => {
+    console.log('Wallet backend Sleep exit protocol activated!');
+    res.json({
+        status: 'success',
+        code: 200,
+    });
+});
+
 export default router;
